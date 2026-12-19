@@ -1,0 +1,72 @@
+{
+    "kernels_to_optimize": [
+        {
+            "rank": 1,
+            "file": "workspace/kernel_matmul_1.py",
+            "op_type": "matmul",
+            "model_shape": {
+                "M": 2048,
+                "N": 2048,
+                "K": 2048
+            },
+            "gpu_time_ms": 14.569,
+            "pct_total": 7.8,
+            "estimated_speedup_potential": "2-3x"
+        },
+        {
+            "rank": 2,
+            "file": "workspace/kernel_matmul_2.py",
+            "op_type": "matmul",
+            "model_shape": {
+                "M": 2048,
+                "N": 2048,
+                "K": 2048
+            },
+            "gpu_time_ms": 13.685,
+            "pct_total": 7.4,
+            "estimated_speedup_potential": "2-3x"
+        },
+        {
+            "rank": 3,
+            "file": "workspace/kernel_matmul_3.py",
+            "op_type": "matmul",
+            "model_shape": {
+                "M": 2048,
+                "N": 2048,
+                "K": 2048
+            },
+            "gpu_time_ms": 13.685,
+            "pct_total": 7.4,
+            "estimated_speedup_potential": "2-3x"
+        },
+        {
+            "rank": 4,
+            "file": "workspace/kernel_matmul_4.py",
+            "op_type": "matmul",
+            "model_shape": {
+                "M": 2048,
+                "N": 2048,
+                "K": 2048
+            },
+            "gpu_time_ms": 5.804,
+            "pct_total": 3.1,
+            "estimated_speedup_potential": "2-3x"
+        },
+        {
+            "rank": 5,
+            "file": "workspace/kernel_flash_attention_5.py",
+            "op_type": "flash_attention",
+            "model_shape": {
+                "batch": 2,
+                "heads": 32,
+                "seq_len": 1024,
+                "head_dim": 64
+            },
+            "gpu_time_ms": 5.439,
+            "pct_total": 2.9,
+            "estimated_speedup_potential": "2-4x"
+        }
+    ],
+    "total_optimization_targets": 5,
+    "covered_gpu_time_pct": 28.6
+}
